@@ -1,0 +1,524 @@
+{
+    "global_metrics": {
+        "stock_length": 12000,
+        "total_bars_used": 45,
+        "total_raw_material": 540000,
+        "total_material_used": 519700,
+        "total_scrap_generated": 20300,
+        "overall_utilization": 96.24,
+        "overall_scrap_percentage": 3.76
+    },
+    "cutting_blueprint": [
+        {
+            "bar_number": 1,
+            "cuts": [
+                10200,
+                1700
+            ],
+            "used_length": 11900,
+            "scrap": 100,
+            "utilization": 99.17
+        },
+        {
+            "bar_number": 2,
+            "cuts": [
+                10200,
+                1700
+            ],
+            "used_length": 11900,
+            "scrap": 100,
+            "utilization": 99.17
+        },
+        {
+            "bar_number": 3,
+            "cuts": [
+                10200,
+                1700
+            ],
+            "used_length": 11900,
+            "scrap": 100,
+            "utilization": 99.17
+        },
+        {
+            "bar_number": 4,
+            "cuts": [
+                10200,
+                1700
+            ],
+            "used_length": 11900,
+            "scrap": 100,
+            "utilization": 99.17
+        },
+        {
+            "bar_number": 5,
+            "cuts": [
+                9600,
+                1700,
+                700
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 6,
+            "cuts": [
+                9600,
+                1700,
+                700
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 7,
+            "cuts": [
+                9600,
+                1700,
+                700
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 8,
+            "cuts": [
+                9600,
+                1700,
+                700
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 9,
+            "cuts": [
+                9600,
+                1700,
+                700
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 10,
+            "cuts": [
+                9600,
+                1700,
+                700
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 11,
+            "cuts": [
+                9600,
+                1700,
+                700
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 12,
+            "cuts": [
+                9600,
+                1700,
+                700
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 13,
+            "cuts": [
+                8400,
+                1700,
+                1700
+            ],
+            "used_length": 11800,
+            "scrap": 200,
+            "utilization": 98.33
+        },
+        {
+            "bar_number": 14,
+            "cuts": [
+                8400,
+                1700,
+                1700
+            ],
+            "used_length": 11800,
+            "scrap": 200,
+            "utilization": 98.33
+        },
+        {
+            "bar_number": 15,
+            "cuts": [
+                8400,
+                1700,
+                1700
+            ],
+            "used_length": 11800,
+            "scrap": 200,
+            "utilization": 98.33
+        },
+        {
+            "bar_number": 16,
+            "cuts": [
+                8400,
+                1700,
+                1700
+            ],
+            "used_length": 11800,
+            "scrap": 200,
+            "utilization": 98.33
+        },
+        {
+            "bar_number": 17,
+            "cuts": [
+                8400,
+                1700,
+                1700
+            ],
+            "used_length": 11800,
+            "scrap": 200,
+            "utilization": 98.33
+        },
+        {
+            "bar_number": 18,
+            "cuts": [
+                8400,
+                1700,
+                1600
+            ],
+            "used_length": 11700,
+            "scrap": 300,
+            "utilization": 97.5
+        },
+        {
+            "bar_number": 19,
+            "cuts": [
+                8400,
+                1600,
+                1600
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 20,
+            "cuts": [
+                8400,
+                1600,
+                1600
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 21,
+            "cuts": [
+                8400,
+                1600,
+                1600
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 22,
+            "cuts": [
+                8400,
+                1600,
+                1600
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 23,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 24,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 25,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 26,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 27,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 28,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 29,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 30,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 31,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 32,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 33,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 34,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 35,
+            "cuts": [
+                7400,
+                4200
+            ],
+            "used_length": 11600,
+            "scrap": 400,
+            "utilization": 96.67
+        },
+        {
+            "bar_number": 36,
+            "cuts": [
+                6300,
+                4200,
+                800,
+                700
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 37,
+            "cuts": [
+                6300,
+                4200,
+                800,
+                500
+            ],
+            "used_length": 11800,
+            "scrap": 200,
+            "utilization": 98.33
+        },
+        {
+            "bar_number": 38,
+            "cuts": [
+                6300,
+                4200,
+                800,
+                500
+            ],
+            "used_length": 11800,
+            "scrap": 200,
+            "utilization": 98.33
+        },
+        {
+            "bar_number": 39,
+            "cuts": [
+                4200,
+                1600,
+                1600,
+                1600,
+                1600,
+                800,
+                500
+            ],
+            "used_length": 11900,
+            "scrap": 100,
+            "utilization": 99.17
+        },
+        {
+            "bar_number": 40,
+            "cuts": [
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                800
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 41,
+            "cuts": [
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                800
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 42,
+            "cuts": [
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                800
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 43,
+            "cuts": [
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                800
+            ],
+            "used_length": 12000,
+            "scrap": 0,
+            "utilization": 100.0
+        },
+        {
+            "bar_number": 44,
+            "cuts": [
+                1600,
+                1600,
+                1600,
+                1600,
+                1600,
+                800,
+                800,
+                800,
+                800,
+                500
+            ],
+            "used_length": 11700,
+            "scrap": 300,
+            "utilization": 97.5
+        },
+        {
+            "bar_number": 45,
+            "cuts": [
+                500,
+                500
+            ],
+            "used_length": 1000,
+            "scrap": 11000,
+            "utilization": 8.33
+        }
+    ]
+}

@@ -1,0 +1,67 @@
+{
+   "stock_length": 12000,
+   "demands": [
+       {
+           "bar_size": 10,
+           "length": 4200,
+           "quantity": 17
+       },
+       {
+           "bar_size": 10,
+           "length": 1700,
+           "quantity": 23
+       },
+       {
+           "bar_size": 10,
+           "length": 1600,
+           "quantity": 46
+       },
+       {
+           "bar_size": 10,
+           "length": 800,
+           "quantity": 12
+       },
+       {
+           "bar_size": 10,
+           "length": 700,
+           "quantity": 9
+       },
+       {
+           "bar_size": 10,
+           "length": 500,
+           "quantity": 6
+       },
+       {
+           "bar_size": 10,
+           "length": 9600,
+           "quantity": 8
+       },
+       {
+           "bar_size": 10,
+           "length": 8400,
+           "quantity": 10
+       },
+       {
+           "bar_size": 10,
+           "length": 7400,
+           "quantity": 13
+       },
+       {
+           "bar_size": 10,
+           "length": 10200,
+           "quantity": 4
+       },
+       {
+           "bar_size": 10,
+           "length": 6300,
+           "quantity": 3
+       }
+     
+   ]
+}
+
+
+
+
+
+
